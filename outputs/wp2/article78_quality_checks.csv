@@ -1,0 +1,21 @@
+dimension,check,passed,checked,rate_percent,grade
+completeness,age available,1157.0,1157,100.0,A
+completeness,recorded_sex available,1157.0,1157,100.0,A
+completeness,routine_visits_365d available,1157.0,1157,100.0,A
+completeness,emergency_visits_365d available,1157.0,1157,100.0,A
+completeness,systolic_bp available,1157.0,1157,100.0,A
+completeness,diastolic_bp available,1157.0,1157,100.0,A
+correctness,Patient identifiers unique,1157.0,1157,100.0,A
+correctness,Recorded sex in declared domain,1157.0,1157,100.0,A
+correctness,Binary outcome valid,1157.0,1157,100.0,A
+correctness,Dataset partition valid,1157.0,1157,100.0,A
+correctness,Prediction date valid,1157.0,1157,100.0,A
+correctness,Follow-up end date valid,1157.0,1157,100.0,A
+concordance,Patient belongs to only one partition,1157.0,1157,100.0,A
+concordance,Follow-up window matches outcome definition,1157.0,1157,100.0,A
+plausibility,Age between 0 and 115,1157.0,1157,100.0,A
+plausibility,Routine visits non-negative,1157.0,1157,100.0,A
+plausibility,Emergency visits non-negative,1157.0,1157,100.0,A
+plausibility,Systolic BP within physiological range,1157.0,1157,100.0,A
+plausibility,Diastolic BP within physiological range,1157.0,1157,100.0,A
+currency,Age of latest measurement at prediction,,0,,N/A

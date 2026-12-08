@@ -1,0 +1,25 @@
+split,subgroup,group,patients,positive_cases,negative_cases,event_rate_percent,thin_subgroup
+development,age_band,0-17,360,22,338,6.111111111111111,False
+development,age_band,18-39,194,4,190,2.0618556701030926,True
+development,age_band,40-64,266,2,264,0.7518796992481203,True
+development,age_band,65+,106,2,104,1.8867924528301887,True
+development,recorded_sex,F,490,17,473,3.4693877551020407,False
+development,recorded_sex,M,436,13,423,2.981651376146789,False
+development,town,Agios Nikolaos,154,8,146,5.194805194805195,False
+development,town,Chania,156,2,154,1.282051282051282,True
+development,town,Heraklion,157,5,152,3.1847133757961785,False
+development,town,Ierapetra,150,4,146,2.666666666666667,True
+development,town,Rethymno,152,5,147,3.289473684210526,False
+development,town,Sitia,157,6,151,3.821656050955414,False
+held_out,age_band,0-17,86,4,82,4.651162790697675,True
+held_out,age_band,18-39,61,1,60,1.639344262295082,True
+held_out,age_band,40-64,60,1,59,1.6666666666666667,True
+held_out,age_band,65+,24,1,23,4.166666666666666,True
+held_out,recorded_sex,F,115,3,112,2.608695652173913,True
+held_out,recorded_sex,M,116,4,112,3.4482758620689653,True
+held_out,town,Agios Nikolaos,36,0,36,0.0,True
+held_out,town,Chania,52,2,50,3.8461538461538463,True
+held_out,town,Heraklion,40,0,40,0.0,True
+held_out,town,Ierapetra,25,1,24,4.0,True
+held_out,town,Rethymno,42,2,40,4.761904761904762,True
+held_out,town,Sitia,36,2,34,5.555555555555555,True

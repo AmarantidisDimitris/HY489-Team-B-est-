@@ -1,0 +1,6 @@
+dimension,worst_score_percent,worst_grade,mean_score_percent,mean_grade
+completeness,100.0,A,100.0,A
+correctness,100.0,A,100.0,A
+concordance,100.0,A,100.0,A
+plausibility,100.0,A,100.0,A
+currency,,N/A,,N/A

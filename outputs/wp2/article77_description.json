@@ -1,0 +1,48 @@
+{
+    "title": "Emergency encounter risk prediction cohort",
+    "identifier": "HY489-2026-27-Track4-TeamB",
+    "origin": "Synthea synthetic patient generator",
+    "real_persons": false,
+    "collection_method": "Simulation",
+    "format": "CSV",
+    "patients": 1157,
+    "rows": 1157,
+    "columns": 12,
+    "predictors": [
+        "age",
+        "recorded_sex",
+        "routine_visits_365d",
+        "emergency_visits_365d",
+        "systolic_bp",
+        "diastolic_bp"
+    ],
+    "prediction_date_min": "2000-01-04",
+    "prediction_date_max": "2025-05-14",
+    "follow_up_end_max": "2026-05-14",
+    "age_min": 0,
+    "age_max": 90,
+    "age_median": 31.0,
+    "sex_distribution": {
+        "F": 605,
+        "M": 552
+    },
+    "town_distribution": {
+        "Chania": 208,
+        "Heraklion": 197,
+        "Rethymno": 194,
+        "Sitia": 193,
+        "Agios Nikolaos": 190,
+        "Ierapetra": 175
+    },
+    "positive_cases": 37,
+    "negative_cases": 1120,
+    "positive_rate_percent": 3.197925669835782,
+    "development_patients": 926,
+    "development_positive_cases": 30,
+    "held_out_patients": 231,
+    "held_out_positive_cases": 7,
+    "historical_window_days": 365,
+    "outcome_window_months": 12,
+    "missing_predictor_values": 0,
+    "duplicate_patients": 0
+}
