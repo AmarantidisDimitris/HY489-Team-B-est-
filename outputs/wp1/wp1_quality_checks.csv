@@ -1,0 +1,13 @@
+metric,value
+rows,1157
+columns,12
+unique_patient_ids,1157
+duplicate_patient_rows,0
+predictors,6
+predictor_values,6942
+present_predictor_values,6942
+missing_predictor_values,0
+split_seed_in_dataset_code,489
+development_held_out_id_overlap,0
+zero_routine_visits,282
+zero_emergency_visits,1040

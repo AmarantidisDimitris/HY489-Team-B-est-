@@ -1,0 +1,11 @@
+risk_or_excluded_information,control
+Future encounters,"Only completed encounters in [T-365 days, T) used in counts"
+Future or unavailable BP measurements,Measurement in history window and linked encounter completed before T
+emergency_visit_within_12m,Label only
+patient_id,Identification and uniqueness checks only
+"prediction_day, window_end_exclusive, split",Metadata only
+town,Subgroup only
+DEATHDATE,Eligibility and outcome only
+Diagnoses and medications,Not selected
+Patient overlap,One row per patient and no overlap across partitions
+Preprocessing and model selection,Development only; confirmation in WP2 pending

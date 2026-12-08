@@ -1,0 +1,7 @@
+town,patients,positive,negative,proposed_threshold,initial_positive_cell_check,proposed_real_data_release
+Agios Nikolaos,36,0,36,5,review_zero,withhold town outcome counts and rates
+Chania,52,2,50,5,suppress,withhold town outcome counts and rates
+Heraklion,40,0,40,5,review_zero,withhold town outcome counts and rates
+Ierapetra,25,1,24,5,suppress,withhold town outcome counts and rates
+Rethymno,42,2,40,5,suppress,withhold town outcome counts and rates
+Sitia,36,2,34,5,suppress,withhold town outcome counts and rates

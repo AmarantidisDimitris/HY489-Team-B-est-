@@ -1,0 +1,2 @@
+PASS: future visits and measurements excluded; unfinished encounter excluded; event on T included in label.
+PASS: event at exclusive end excluded; changing future outcome does not change predictors.

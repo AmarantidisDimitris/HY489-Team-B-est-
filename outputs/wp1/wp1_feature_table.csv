@@ -1,0 +1,7 @@
+feature,source,computation,availability_relative_to_T
+age,patients.csv: BIRTHDATE,Age in completed years,At T
+recorded_sex,patients.csv: GENDER,"Recorded category, whitespace stripped",Assumed known at T (static table)
+routine_visits_365d,"encounters.csv: PATIENT, STOP, ENCOUNTERCLASS","Completed ambulatory/outpatient/wellness encounters in [T-365 days, T)",Before T
+emergency_visits_365d,"encounters.csv: PATIENT, STOP, ENCOUNTERCLASS","Completed emergency encounters in [T-365 days, T)",Before T
+systolic_bp,"observations.csv: PATIENT, ENCOUNTER, CODE, DATE, VALUE, UNITS; encounters.csv: Id, PATIENT, STOP","Latest eligible 8480-6 in mm[Hg] in [T-365 days, T)",Measurement and linked encounter completion before T
+diastolic_bp,"observations.csv: PATIENT, ENCOUNTER, CODE, DATE, VALUE, UNITS; encounters.csv: Id, PATIENT, STOP","Latest eligible 8462-4 in mm[Hg] in [T-365 days, T)",Measurement and linked encounter completion before T

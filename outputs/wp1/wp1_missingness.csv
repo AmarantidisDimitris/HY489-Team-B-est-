@@ -1,0 +1,8 @@
+feature,missing_all,missing_pct,development_missing,held_out_missing
+age,0,0.0,0,0
+recorded_sex,0,0.0,0,0
+routine_visits_365d,0,0.0,0,0
+emergency_visits_365d,0,0.0,0,0
+systolic_bp,0,0.0,0,0
+diastolic_bp,0,0.0,0,0
+town,0,0.0,0,0

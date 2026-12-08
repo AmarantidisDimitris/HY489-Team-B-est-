@@ -1,0 +1,4 @@
+split,patients,positive,negative,positive_pct
+development,926,30,896,3.24
+held_out,231,7,224,3.03
+total,1157,37,1120,3.2

@@ -1,0 +1,8 @@
+field,proposed_handling
+age,No score until verified
+recorded_sex,Explicit Unknown category
+routine_visits_365d,Zero only when successful query finds no qualifying records; otherwise no score until verified
+emergency_visits_365d,Same rule as routine visits
+systolic_bp,"Development-only median, fitted within training folds for CV"
+diastolic_bp,"Development-only median, fitted within training folds for CV"
+town,Unknown for subgroup reporting; not a predictor
